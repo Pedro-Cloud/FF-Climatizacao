@@ -1,0 +1,8 @@
+{
+  "name": "FF Climatização - Ar Profissional",
+  "description": "Landing page de alta conversão para serviços de climatização, instalação e manutenção de ar-condicionado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
